@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title detail">
+<title id="title">Choice model estimation benchmark</title>
+<desc id="detail">Across 180 seeded synthetic cases, exhaustive LP, single pricing, and multiple pricing matched the exhaustive objective in 180 cases; penalized selection matched in 136. Exhaustive LP median and 90th percentile runtimes were 8.6 milliseconds and 1.54 seconds, single pricing 41.4 milliseconds and 347 milliseconds, multiple pricing 15.7 milliseconds and 135 milliseconds, and penalized selection 65.2 milliseconds and 1.32 seconds.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#162639}
+.title{font-size:29px;font-weight:700}.subtitle{font-size:16px;fill:#49586d}
+.panel{font-size:18px;font-weight:700}.note{font-size:13px;fill:#54647c}.label{font-size:15px;font-weight:700}.code{font-size:12px;fill:#54647c}
+</style>
+<rect x="1" y="1" width="958" height="438" rx="16" fill="#fff" stroke="#dbe3eb" stroke-width="2"/>
+<text x="28" y="45" class="title">Choice model estimation benchmark</text>
+<text x="28" y="71" class="subtitle">180 seeded synthetic cases · exact column generation versus exhaustive enumeration</text>
+<line x1="28" y1="91" x2="932" y2="91" stroke="#dbe3eb"/>
+<text x="220" y="122" class="panel">Runtime per case</text>
+<circle cx="226" cy="148" r="5" fill="#007f85"/><text x="239" y="152" class="note">Median</text>
+<polygon points="320,142 326,148 320,154 314,148" fill="#fff" stroke="#007f85" stroke-width="2"/><text x="332" y="152" class="note">90th percentile · log scale</text>
+<text x="662" y="122" class="panel">Objective agreement</text>
+<text x="662" y="152" class="note">Within 10⁻⁶ of the exhaustive LP</text>
+<line x1="220" y1="177" x2="220" y2="356" stroke="#e4ebf2"/><text x="220" y="377" class="note" text-anchor="middle">1 ms</text>
+<line x1="310" y1="177" x2="310" y2="356" stroke="#e4ebf2"/><text x="310" y="377" class="note" text-anchor="middle">10 ms</text>
+<line x1="400" y1="177" x2="400" y2="356" stroke="#e4ebf2"/><text x="400" y="377" class="note" text-anchor="middle">100 ms</text>
+<line x1="490" y1="177" x2="490" y2="356" stroke="#e4ebf2"/><text x="490" y="377" class="note" text-anchor="middle">1 s</text>
+<line x1="580" y1="177" x2="580" y2="356" stroke="#e4ebf2"/><text x="580" y="377" class="note" text-anchor="middle">10 s</text>
+<text x="28" y="188" class="label">Exhaustive LP</text><text x="28" y="204" class="code">GB</text>
+<line x1="304.06" y1="191" x2="506.96" y2="191" stroke="#54647c" stroke-width="2"/>
+<circle cx="304.06" cy="191" r="5.4" fill="#54647c"/>
+<polygon points="506.96,185 512.96,191 506.96,197 500.96,191" fill="#fff" stroke="#54647c" stroke-width="2"/>
+<rect x="662" y="184" width="155" height="14" rx="7" fill="#eaf0f5"/>
+<rect x="662" y="184" width="155.00" height="14" rx="7" fill="#54647c"/>
+<text x="833" y="196" class="label">180 / 180</text>
+<text x="28" y="236" class="label">Single pricing</text><text x="28" y="252" class="code">CGSP</text>
+<line x1="365.49" y1="239" x2="448.61" y2="239" stroke="#007f85" stroke-width="2"/>
+<circle cx="365.49" cy="239" r="5.4" fill="#007f85"/>
+<polygon points="448.61,233 454.61,239 448.61,245 442.61,239" fill="#fff" stroke="#007f85" stroke-width="2"/>
+<rect x="662" y="232" width="155" height="14" rx="7" fill="#eaf0f5"/>
+<rect x="662" y="232" width="155.00" height="14" rx="7" fill="#007f85"/>
+<text x="833" y="244" class="label">180 / 180</text>
+<text x="28" y="284" class="label">Multiple pricing</text><text x="28" y="300" class="code">CGMP</text>
+<line x1="327.69" y1="287" x2="411.80" y2="287" stroke="#007f85" stroke-width="2"/>
+<circle cx="327.69" cy="287" r="5.4" fill="#007f85"/>
+<polygon points="411.80,281 417.8,287 411.80,293 405.8,287" fill="#fff" stroke="#007f85" stroke-width="2"/>
+<rect x="662" y="280" width="155" height="14" rx="7" fill="#eaf0f5"/>
+<rect x="662" y="280" width="155.00" height="14" rx="7" fill="#007f85"/>
+<text x="833" y="292" class="label">180 / 180</text>
+<text x="28" y="332" class="label">Penalized selection</text><text x="28" y="348" class="code">CGMPSub</text>
+<line x1="383.29" y1="335" x2="500.87" y2="335" stroke="#945416" stroke-width="2"/>
+<circle cx="383.29" cy="335" r="5.4" fill="#945416"/>
+<polygon points="500.87,329 506.87,335 500.87,341 494.87,335" fill="#fff" stroke="#945416" stroke-width="2"/>
+<rect x="662" y="328" width="155" height="14" rx="7" fill="#eaf0f5"/>
+<rect x="662" y="328" width="117.11" height="14" rx="7" fill="#945416"/>
+<text x="833" y="340" class="label">136 / 180</text>
+<line x1="28" y1="391" x2="932" y2="391" stroke="#dbe3eb"/>
+<text x="28" y="414" class="note">Source: Summary.csv · Recorded runtimes include model construction and solving.</text>
+</svg>

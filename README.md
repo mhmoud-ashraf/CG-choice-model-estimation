@@ -4,6 +4,14 @@ This project estimates customer choice from observed assortment-level purchase s
 
 Eyad Moria and Mahmoud Elsayed (me) developed the project as *Machine Learning-Driven Column Generation in Assortment Optimization* as our final project for IE 3051: Large-Scale and Computational Optimization. This project proposes learning which columns to retain. The implemented experiments compare exhaustive enumeration, two exact column-generation methods, and a penalized mixed-integer selector. The learned selector remains future work. The fitted model estimates demand for assortment optimization.
 
+## Benchmark at a glance
+
+Both exact column-generation variants matched the exhaustive LP objective within `1e-6` on **all 180 seeded cases**. Exhaustive LP had the lowest median runtime (8.6 ms), while multiple pricing had the lowest 90th-percentile runtime (135 ms). The penalized MILP selector matched the reference in 136 cases; it is not a learned selector.
+
+![Benchmark chart: single pricing and multiple pricing match the exhaustive LP in 180 of 180 cases; penalized selection matches in 136. Exhaustive LP has the lowest median runtime, while multiple pricing has the lowest 90th-percentile runtime.](docs/benchmark-overview.svg)
+
+Source: [Summary.csv](Summary.csv). Runtime markers show the median and nearest-rank 90th percentile of the recorded `Time(...)` values. Agreement counts compare absolute training objective differences to exhaustive LP on the same cases.
+
 ## Quick start
 
 Use Python 3.10 or later. From the repository root on macOS or Linux, run
@@ -55,3 +63,4 @@ model = ColGenSP(instance).CG_solve()
 print(model.objVal, model.validation_error)
 print(model.probabilities)  # Keys are (option, assortment).
 ```
+
