@@ -2,7 +2,7 @@
 
 This project estimates customer choice from observed assortment-level purchase shares. Each customer follows a preference ranking and selects the highest-ranked available option, including the no-purchase option. The estimator fits a mixture of rankings by minimizing the sum of absolute errors in the observed shares.
 
-Eyad Moria and Mahmoud Elsayed developed the project as *Machine Learning-Driven Column Generation in Assortment Optimization*. The presentation proposes learning which columns to retain. The implemented experiments compare exhaustive enumeration, two exact column-generation methods, and a penalized mixed-integer selector. The learned selector remains future work. The fitted model estimates demand for assortment optimization.
+Eyad Moria and Mahmoud Elsayed (me) developed the project as *Machine Learning-Driven Column Generation in Assortment Optimization* as our final project for IE 3051: Large-Scale and Computational Optimization. This project proposes learning which columns to retain. The implemented experiments compare exhaustive enumeration, two exact column-generation methods, and a penalized mixed-integer selector. The learned selector remains future work. The fitted model estimates demand for assortment optimization.
 
 ## Quick start
 
